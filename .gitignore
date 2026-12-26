@@ -5,3 +5,7 @@ LumaKey/*.res
 LumaKey/*.log
 LumaKeyMac/LumaKey
 LumaKeyMac/*.log
+
+# Local PACT session data
+/ai/pact/cache/runs/
+/ai/pact/cache/retained/
